@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project 2 품질 분석 대시보드 포털</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f1f5f9;
+      color: #0f172a;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 36px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      color: #0d9488;
+      background: #ccfbf1;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 32px;
+      letter-spacing: -0.03em;
+      margin: 0 0 10px;
+      color: #0f172a;
+    }
+    p.desc {
+      color: #64748b;
+      font-size: 16px;
+      margin: 0;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+      margin-top: 28px;
+    }
+    .card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      text-decoration: none;
+      color: inherit;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      border-color: #cbd5e1;
+    }
+    .card-badge {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+    .badge-eda {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+    .badge-review {
+      background: #fef3c7;
+      color: #b45309;
+    }
+    .badge-corr {
+      background: #dcfce7;
+      color: #15803d;
+    }
+    .card h2 {
+      font-size: 19px;
+      margin: 0 0 8px;
+      color: #1e293b;
+    }
+    .card p {
+      font-size: 13.5px;
+      color: #64748b;
+      margin: 0 0 18px;
+      flex-grow: 1;
+      line-height: 1.55;
+    }
+    .card-link-text {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #0284c7;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .card:hover .card-link-text {
+      color: #0369a1;
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 48px;
+      text-align: center;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="tag">Cloudflare Pages Dashboard</span>
+      <h1>Project 2 품질 분석 대시보드 포털</h1>
+      <p class="desc">부품 입고검사 실적, 협력사 재계약 검토 및 생산조건 상관관계 분석 보고서</p>
+    </header>
+
+    <div class="cards">
+      <a class="card" href="./inspection-eda/inspection_dashboard.html">
+        <div>
+          <span class="card-badge badge-eda">02회차 / 기본 대시보드</span>
+          <h2>입고검사 탐색적 분석 (EDA)</h2>
+          <p>전체 6,000개 부품의 입고검사 실적, 판정 결과, 불량률 및 협력사별·검사주차별 동적 필터링 대시보드</p>
+        </div>
+        <div class="card-link-text">대시보드 열기 &rarr;</div>
+      </a>
+
+      <a class="card" href="./supplier-review/supplier_review.html">
+        <div>
+          <span class="card-badge badge-review">03회차 / 심화 분석</span>
+          <h2>협력사 재계약 품질 검토</h2>
+          <p>치수 통계표, 히스토그램, 박스플롯 분포 분석과 품질 결론이 포함된 협력사 재계약 의사결정 대시보드</p>
+        </div>
+        <div class="card-link-text">검토 보고서 열기 &rarr;</div>
+      </a>
+
+      <a class="card" href="./correlation-analysis/correlation_dashboard.html">
+        <div>
+          <span class="card-badge badge-corr">04회차 / 생산조건 상관관계</span>
+          <h2>협력사 생산조건 검토</h2>
+          <p>공구 사용량(누적가공수)과 치수의 상관관계, A사 설비별(M1/M2) 동일 축 비교 및 다차원 인터랙티브 탐색기</p>
+        </div>
+        <div class="card-link-text">상관분석 보고서 열기 &rarr;</div>
+      </a>
+    </div>
+
+    <footer>
+      외부 API 및 서버 통신 없이 브라우저에서 바로 동작하는 독립형 정적 대시보드 패키지
+    </footer>
+  </div>
+</body>
+</html>
+
