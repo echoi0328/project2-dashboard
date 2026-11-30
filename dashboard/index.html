@@ -93,6 +93,10 @@
       background: #ede9fe;
       color: #6d28d9;
     }
+    .badge-hrd {
+      background: #fce7f3;
+      color: #be185d;
+    }
     .card h2 {
       font-size: 19px;
       margin: 0 0 8px;
@@ -129,11 +133,29 @@
   <div class="container">
     <header>
       <span class="tag">Cloudflare Pages Dashboard</span>
-      <h1>Project 2 품질 & 머신러닝 분석 포털</h1>
-      <p class="desc">부품 입고검사 실적, 협력사 재계약 검토, 생산조건 분석 및 배송 지연 예측 모델 대시보드</p>
+      <h1>Project 2 품질 & 비즈니스 분석 포털</h1>
+      <p class="desc">부품 입고검사 실적, 협력사 재계약 검토, 생산조건 분석, 배송 지연 예측 및 사내 교육 평가 대시보드</p>
     </header>
 
     <div class="cards">
+      <a class="card" href="./training-review/training_review.html" style="border: 2px solid #f472b6;">
+        <div>
+          <span class="card-badge badge-hrd">13회차 / HRD 교육 운영 분석</span>
+          <h2>2026 교육 운영 검토 및 개선 대시보드</h2>
+          <p>전체 32개 교육 회차 운영 실적(수강 연인원 1,019명, 운영비, 응답률), 만족도-기대도 다차원 필터링 및 2027년 사내 교육 운영 개선안 대시보드</p>
+        </div>
+        <div class="card-link-text" style="color: #be185d; font-weight: 700;">교육 검토 대시보드 열기 &rarr;</div>
+      </a>
+
+      <a class="card" href="./delivery-delay-model/delivery_model_review.html">
+        <div>
+          <span class="card-badge badge-ml">10회차 / 머신러닝 예측 모델</span>
+          <h2>물류 배송 지연 예측 4대 모델 검토</h2>
+          <p>의사결정나무(깊이 4, 6) 및 랜덤포레스트(기본, 가중치) 4대 모델 성능 비교, 혼동행렬, 임계값 분석 및 운영 점검 대시보드</p>
+        </div>
+        <div class="card-link-text">예측 모델 대시보드 열기 &rarr;</div>
+      </a>
+
       <a class="card" href="./inspection-eda/inspection_dashboard.html">
         <div>
           <span class="card-badge badge-eda">02회차 / 기본 대시보드</span>
@@ -159,15 +181,6 @@
           <p>공구 사용량(누적가공수)과 치수의 상관관계, A사 설비별(M1/M2) 동일 축 비교 및 다차원 인터랙티브 탐색기</p>
         </div>
         <div class="card-link-text">상관분석 보고서 열기 &rarr;</div>
-      </a>
-
-      <a class="card" href="./delivery-delay-model/delivery_model_review.html">
-        <div>
-          <span class="card-badge badge-ml">10회차 / 머신러닝 예측 모델</span>
-          <h2>물류 배송 지연 예측 4대 모델 검토</h2>
-          <p>의사결정나무(깊이 4, 6) 및 랜덤포레스트(기본, 가중치) 4대 모델 성능 비교, 혼동행렬, 임계값 분석 및 운영 점검 대시보드</p>
-        </div>
-        <div class="card-link-text">예측 모델 대시보드 열기 &rarr;</div>
       </a>
     </div>
 
